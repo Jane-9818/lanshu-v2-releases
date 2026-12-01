@@ -1,11 +1,19 @@
 {
-    "version":  "2.3.8",
-    "notes":  "以前的日报点一下就展开、马上有内容；主播工时的修改记录一点就开；截图不在服务器时写清原因。",
-    "pub_date":  "2026-11-30T23:58:58Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY2kwN2RvUEdIZ1JKdHhWVjNERndlRThRVjViM2I0aDZZdkFZL3hJMjJTekx2NHVjQldLOWhUd2hscVpEZE1rTkdjUWo1ZUd4L0pEYUVKc3RyN0pHMVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDgzMDQ4CWZpbGU65r6c5p6iIHYyXzIuMy44X3g2NC1zZXR1cC5leGUKYWRVZ2tWSjJaWXUrVWN4VzN5OUhQSXhnRnJrUkw3NlY5K2tBQi9EYmtoMmJjaGFQTFY1dlR3ZytsVkdNTktZSWdFbFVWQTVEUTJZcVVSWFMwQ281RFE9PQo=",
-                                             "url":  "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.8/lanshu-v2_2.3.8_x64-setup.exe"
-                                         }
-                  }
+  "version": "2.3.8",
+  "notes": "以前的日报点一下就展开、马上有内容；主播工时的修改记录一点就开；截图不在服务器时写清原因。",
+  "pub_date": "2026-11-30T23:58:58Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY2kwN2RvUEdIZ1JKdHhWVjNERndlRThRVjViM2I0aDZZdkFZL3hJMjJTekx2NHVjQldLOWhUd2hscVpEZE1rTkdjUWo1ZUd4L0pEYUVKc3RyN0pHMVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDgzMDQ4CWZpbGU65r6c5p6iIHYyXzIuMy44X3g2NC1zZXR1cC5leGUKYWRVZ2tWSjJaWXUrVWN4VzN5OUhQSXhnRnJrUkw3NlY5K2tBQi9EYmtoMmJjaGFQTFY1dlR3ZytsVkdNTktZSWdFbFVWQTVEUTJZcVVSWFMwQ281RFE9PQo=",
+      "url": "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.8/lanshu-v2_2.3.8_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY25kWDI3azNiaXNLbmtQUlJ3SGo3N05hQXJqbC83SWFEcXQyaklVOXZyY2dFRzF5bnNLaFZVcHRObU5JeW9zc04zSUk1U1VITTFEdnArcE9leDU2M0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDgzMTEwCWZpbGU65r6c5p6iIHYyLmFwcC50YXIuZ3oKWWlRVXhKKy9IMEtTRC9YeFJxSERqNlF0ZVJXK1NOSnlWM0hGbG14ZzhLY3FCd2hFQm85YmJKZ0pwR3R6THZRcUhzZ0x0RXlDbmxIWm01RWRQNm5NQ1E9PQo=",
+      "url": "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.8/LANSHU-v2.3.8-macOS-universal.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY25kWDI3azNiaXNLbmtQUlJ3SGo3N05hQXJqbC83SWFEcXQyaklVOXZyY2dFRzF5bnNLaFZVcHRObU5JeW9zc04zSUk1U1VITTFEdnArcE9leDU2M0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDgzMTEwCWZpbGU65r6c5p6iIHYyLmFwcC50YXIuZ3oKWWlRVXhKKy9IMEtTRC9YeFJxSERqNlF0ZVJXK1NOSnlWM0hGbG14ZzhLY3FCd2hFQm85YmJKZ0pwR3R6THZRcUhzZ0x0RXlDbmxIWm01RWRQNm5NQ1E9PQo=",
+      "url": "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.8/LANSHU-v2.3.8-macOS-universal.app.tar.gz"
+    }
+  }
 }
