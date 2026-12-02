@@ -1,11 +1,19 @@
 {
-    "version":  "2.3.11",
-    "notes":  "店铺直播时长的「待确认」跟主播工时走（主播工时确认过的这里也算已确认），同一场交了两遍的第二行标「重复·只算一次」不重复计；主播工时日期筛选（本周/本月/自定义、日历）点一下就生效，换范围马上标「正在更新…」；店铺直播时长换日期、品牌、主播同样点一下就生效。",
-    "pub_date":  "2026-12-02T23:41:47Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY2xKRnY3eW5LVDlDS0NwanFsZy9XakJzTEhyWVpEZEFUaVZKTmxUMVhrNGMyK25WTlhBbE4yK25OWkFGS0R3bVdRbGRzZ2xWWnhSUVAzeUUybjhBTnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjU0ODEwCWZpbGU65r6c5p6iIHYyXzIuMy4xMV94NjQtc2V0dXAuZXhlCklxZERtT2VrZDg4ZjROWGFqa3VvVURjMDNXcjhUY0E5Y21lMWF5dTI5TStwaUg5Wml6cTBXalppd1N2c0licWtlbmNFZkJlVEp0dmRYWFk2a2dnSUJBPT0K",
-                                             "url":  "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.11/lanshu-v2_2.3.11_x64-setup.exe"
-                                         }
-                  }
+  "version": "2.3.11",
+  "notes": "店铺直播时长的「待确认」跟主播工时走（主播工时确认过的这里也算已确认），同一场交了两遍的第二行标「重复·只算一次」不重复计；主播工时日期筛选（本周/本月/自定义、日历）点一下就生效，换范围马上标「正在更新…」；店铺直播时长换日期、品牌、主播同样点一下就生效。",
+  "pub_date": "2026-12-02T23:41:47Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY2xKRnY3eW5LVDlDS0NwanFsZy9XakJzTEhyWVpEZEFUaVZKTmxUMVhrNGMyK25WTlhBbE4yK25OWkFGS0R3bVdRbGRzZ2xWWnhSUVAzeUUybjhBTnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjU0ODEwCWZpbGU65r6c5p6iIHYyXzIuMy4xMV94NjQtc2V0dXAuZXhlCklxZERtT2VrZDg4ZjROWGFqa3VvVURjMDNXcjhUY0E5Y21lMWF5dTI5TStwaUg5Wml6cTBXalppd1N2c0licWtlbmNFZkJlVEp0dmRYWFk2a2dnSUJBPT0K",
+      "url": "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.11/lanshu-v2_2.3.11_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY25hUnZMdnlpU3R4TVY4MzZKN3NtRjJTSmxRMVNya1VTeTU2cGtjVjZibXE1YUdMVUVGQWEvaXB5M2xzM2xVTjlXUlczb2d4L2lsdmU0RWdGWFZUQWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjU0ODEzCWZpbGU65r6c5p6iIHYyLmFwcC50YXIuZ3oKMlFuSVo2OHJRVlMzVzhXNFZHT3o1OTBIY3hoOTVEUHF1OElYNzJ4ekFxcU81K2pCOEdHYmpCQ2lqUFJEK1E1TVEydmgyRUgrbW1IUTdLbWVsSDZnQVE9PQo=",
+      "url": "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.11/LANSHU-v2.3.11-macOS-universal.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY25hUnZMdnlpU3R4TVY4MzZKN3NtRjJTSmxRMVNya1VTeTU2cGtjVjZibXE1YUdMVUVGQWEvaXB5M2xzM2xVTjlXUlczb2d4L2lsdmU0RWdGWFZUQWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjU0ODEzCWZpbGU65r6c5p6iIHYyLmFwcC50YXIuZ3oKMlFuSVo2OHJRVlMzVzhXNFZHT3o1OTBIY3hoOTVEUHF1OElYNzJ4ekFxcU81K2pCOEdHYmpCQ2lqUFJEK1E1TVEydmgyRUgrbW1IUTdLbWVsSDZnQVE9PQo=",
+      "url": "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.11/LANSHU-v2.3.11-macOS-universal.app.tar.gz"
+    }
+  }
 }
