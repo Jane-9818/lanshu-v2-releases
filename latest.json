@@ -1,19 +1,11 @@
 {
-  "version": "2.3.9",
-  "notes": "日历、下拉和菜单统一浮在最上层，不会再被卡片切掉；主播工时「开始日期」「结束日期」的日历能完整看到。",
-  "pub_date": "2026-12-02T00:19:29Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY3N5QnRURjVBTGdMUzkrQWxkcnNsZFpCZ2pjZENXRnM5aVRsMEdCYWg2Nzc0ZmlMSEQ5VHdxaS9VZjYrNERXQ3hrVDlUbm16eXg0YURZMElMUUk2eWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTcwNjc1CWZpbGU65r6c5p6iIHYyXzIuMy45X3g2NC1zZXR1cC5leGUKWjh3cVgwL1VOcWl5eW9jOWQ3bTZ4a1lsQUsrT3h1ZUZsM1gyNVYwQ0FiTkZPQlhDNXVrc2tlSmIxdHlZQVdqdEUyRC9oK1hWNTV2MXBCUENNRXh4RFE9PQo=",
-      "url": "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.9/lanshu-v2_2.3.9_x64-setup.exe"
-    },
-    "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY2k1NnRqdlltNktSb1l4alhGYzFRZllzK3RpOU51VnpYRk15OGRESVdiL0d0MDc4K2UyMTg4Y043KzdMdzUyMGtHMTc3OG9DYmRtVmY3MnFEemcvZXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTcwNzM5CWZpbGU65r6c5p6iIHYyLmFwcC50YXIuZ3oKKzZTTmhzajkyalBnSWNSNUZDaUwrenNUM2l1SDVlSTFlM3NjYWd1THRXdWxKY0RSckg1QXRmSGtJOFFkWGZqT3NBWjl0YWg4OFF1emhDMkQ4OEJpREE9PQo=",
-      "url": "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.9/LANSHU-v2.3.9-macOS-universal.app.tar.gz"
-    },
-    "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY2k1NnRqdlltNktSb1l4alhGYzFRZllzK3RpOU51VnpYRk15OGRESVdiL0d0MDc4K2UyMTg4Y043KzdMdzUyMGtHMTc3OG9DYmRtVmY3MnFEemcvZXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTcwNzM5CWZpbGU65r6c5p6iIHYyLmFwcC50YXIuZ3oKKzZTTmhzajkyalBnSWNSNUZDaUwrenNUM2l1SDVlSTFlM3NjYWd1THRXdWxKY0RSckg1QXRmSGtJOFFkWGZqT3NBWjl0YWg4OFF1emhDMkQ4OEJpREE9PQo=",
-      "url": "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.9/LANSHU-v2.3.9-macOS-universal.app.tar.gz"
-    }
-  }
+    "version":  "2.3.10",
+    "notes":  "直播日报加了「直播运营」（必填，从排班网站运营名单选），以前的日报能补选、能按运营筛选；主播工时、导出和佣金页按日报上选的运营算，导出里空着的运营按提交人/登记账号补全；补录一场也能选运营；主播工时「自定义」起止日期点哪天就是哪天。",
+    "pub_date":  "2026-12-02T03:51:40Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY2pTKzBDeStMdkozUTRBTHBzMFVIWC9Yd0U0Nno2S1I0RkcwQVFjKzJyd2NVdDQyNmRzU0RUVzM0MXlJVFVnL2g5em5Ba09TdnpEMEt4bWxFZHlCWHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTgzMzQwCWZpbGU65r6c5p6iIHYyXzIuMy4xMF94NjQtc2V0dXAuZXhlCmcxVmFQUEYrc1lrdWJpdytsQ0FkMitvVWdiZnRpSjZrMFdMUkZjNEVoNnloemVCdEYwSnZzOGJRd21ZelBCaklHcTBuSzdLS014ZEVSUEVWbnU3b0J3PT0K",
+                                             "url":  "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.10/lanshu-v2_2.3.10_x64-setup.exe"
+                                         }
+                  }
 }
