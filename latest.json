@@ -1,19 +1,11 @@
 {
-  "version": "2.3.10",
-  "notes": "直播日报加了「直播运营」（必填，从排班网站运营名单选），以前的日报能补选、能按运营筛选；主播工时、导出和佣金页按日报上选的运营算，导出里空着的运营按提交人/登记账号补全；补录一场也能选运营；主播工时「自定义」起止日期点哪天就是哪天。",
-  "pub_date": "2026-12-02T03:51:40Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY2pTKzBDeStMdkozUTRBTHBzMFVIWC9Yd0U0Nno2S1I0RkcwQVFjKzJyd2NVdDQyNmRzU0RUVzM0MXlJVFVnL2g5em5Ba09TdnpEMEt4bWxFZHlCWHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTgzMzQwCWZpbGU65r6c5p6iIHYyXzIuMy4xMF94NjQtc2V0dXAuZXhlCmcxVmFQUEYrc1lrdWJpdytsQ0FkMitvVWdiZnRpSjZrMFdMUkZjNEVoNnloemVCdEYwSnZzOGJRd21ZelBCaklHcTBuSzdLS014ZEVSUEVWbnU3b0J3PT0K",
-      "url": "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.10/lanshu-v2_2.3.10_x64-setup.exe"
-    },
-    "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY2xGK3p6cWo3RWt3eTU4cGNrRWhCTVd0MnBFbHVYYUh6UytnNEVuK2JrY1pDRmpXNDhCSTA2MVlURzdFOHV0UkthZDRHSUlyOWZiMHdqL0EvTytrMmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTgzNDAzCWZpbGU65r6c5p6iIHYyLmFwcC50YXIuZ3oKS3hkbDA3bXJnMGlYbDBhRkVCQW9meFFzc2lYZVg4aWs2YzVwbTJiaEhsUTVRV0xDWDY5MjhiR3hYRURwb0JXL3dJeFNLZ1VRK096RDBHdFN0Yjd5Q3c9PQo=",
-      "url": "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.10/LANSHU-v2.3.10-macOS-universal.app.tar.gz"
-    },
-    "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY2xGK3p6cWo3RWt3eTU4cGNrRWhCTVd0MnBFbHVYYUh6UytnNEVuK2JrY1pDRmpXNDhCSTA2MVlURzdFOHV0UkthZDRHSUlyOWZiMHdqL0EvTytrMmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTgzNDAzCWZpbGU65r6c5p6iIHYyLmFwcC50YXIuZ3oKS3hkbDA3bXJnMGlYbDBhRkVCQW9meFFzc2lYZVg4aWs2YzVwbTJiaEhsUTVRV0xDWDY5MjhiR3hYRURwb0JXL3dJeFNLZ1VRK096RDBHdFN0Yjd5Q3c9PQo=",
-      "url": "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.10/LANSHU-v2.3.10-macOS-universal.app.tar.gz"
-    }
-  }
+    "version":  "2.3.11",
+    "notes":  "店铺直播时长的「待确认」跟主播工时走（主播工时确认过的这里也算已确认），同一场交了两遍的第二行标「重复·只算一次」不重复计；主播工时日期筛选（本周/本月/自定义、日历）点一下就生效，换范围马上标「正在更新…」；店铺直播时长换日期、品牌、主播同样点一下就生效。",
+    "pub_date":  "2026-12-02T23:41:47Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY2xKRnY3eW5LVDlDS0NwanFsZy9XakJzTEhyWVpEZEFUaVZKTmxUMVhrNGMyK25WTlhBbE4yK25OWkFGS0R3bVdRbGRzZ2xWWnhSUVAzeUUybjhBTnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjU0ODEwCWZpbGU65r6c5p6iIHYyXzIuMy4xMV94NjQtc2V0dXAuZXhlCklxZERtT2VrZDg4ZjROWGFqa3VvVURjMDNXcjhUY0E5Y21lMWF5dTI5TStwaUg5Wml6cTBXalppd1N2c0licWtlbmNFZkJlVEp0dmRYWFk2a2dnSUJBPT0K",
+                                             "url":  "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.11/lanshu-v2_2.3.11_x64-setup.exe"
+                                         }
+                  }
 }
