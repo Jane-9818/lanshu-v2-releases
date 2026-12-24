@@ -1,11 +1,19 @@
 {
-    "version":  "2.3.12",
-    "notes":  "团队自出题支持问答题：运营写文字作答，交卷后显示「待批改」；组长批改问答题后，这一关按 80% 重新算是否过关。管理员给团队出了自己的题，新人培训只显示「团队自出题」，系统的新人培训题不出现，现在就能开始。答题一次只出一道，用上一题、下一题，最后交卷。管理员没给团队出题的，还是原来的系统新人培训。",
-    "pub_date":  "2026-12-24T01:04:54Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY2srRGVpQXJsOTduUWFqZlJaVUNFSUs4R2tGWHdFRDlXUEovTUlnbVZyQWlPSW5aLzd0SVRVdXpvVEdqWUVJRURwZE9QNFgxQnBKZmhIQzQ1bng0NlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc0MjAwCWZpbGU65r6c5p6iIHYyXzIuMy4xMl94NjQtc2V0dXAuZXhlCnA4M01DQ0wyaTRxWHRkeFBmbExSSjh1bzMvTGNqRit4SjRSMFFoZ2twcjVvZURXM1NzOGFoNFB6QzVoL2wwdExKQXBLSEZ1WkFveDdjQ09Da2JMNkRBPT0K",
-                                             "url":  "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.12/lanshu-v2_2.3.12_x64-setup.exe"
-                                         }
-                  }
+    "version": "2.3.12",
+    "notes": "团队自出题支持问答题：运营写文字作答，交卷后显示「待批改」；组长批改问答题后，这一关按 80% 重新算是否过关。管理员给团队出了自己的题，新人培训只显示「团队自出题」，系统的新人培训题不出现，现在就能开始。答题一次只出一道，用上一题、下一题，最后交卷。管理员没给团队出题的，还是原来的系统新人培训。",
+    "pub_date": "2026-12-24T01:04:54Z",
+    "platforms": {
+        "windows-x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY2srRGVpQXJsOTduUWFqZlJaVUNFSUs4R2tGWHdFRDlXUEovTUlnbVZyQWlPSW5aLzd0SVRVdXpvVEdqWUVJRURwZE9QNFgxQnBKZmhIQzQ1bng0NlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc0MjAwCWZpbGU65r6c5p6iIHYyXzIuMy4xMl94NjQtc2V0dXAuZXhlCnA4M01DQ0wyaTRxWHRkeFBmbExSSjh1bzMvTGNqRit4SjRSMFFoZ2twcjVvZURXM1NzOGFoNFB6QzVoL2wwdExKQXBLSEZ1WkFveDdjQ09Da2JMNkRBPT0K",
+            "url": "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.12/lanshu-v2_2.3.12_x64-setup.exe"
+        },
+        "darwin-aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY3FZazJLUWovU2ZXV3k1a1VwSTZpdDRDY2NsK1Q2YmVMZHJadDVkWnNBbE52REMraTBDZXNjaGhnUmJZYWlEQkU1NGxWaUtWM2ErWHFSU2ZDTnZHNHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDczODUxCWZpbGU65r6c5p6iIHYyLmFwcC50YXIuZ3oKa1hVUGx3QnhKeVhMcmlxMnFQWTVHdVBqYUFDeUF0b0ZPQW92bndOdVNxTEYxL09jKzgrSlhuY3JGN1lHTHpkUUk5S29Ib2hLL01UN3hrWGJVRmsrQmc9PQo=",
+            "url": "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.12/LANSHU-v2.3.12-macOS-universal.app.tar.gz"
+        },
+        "darwin-x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY3FZazJLUWovU2ZXV3k1a1VwSTZpdDRDY2NsK1Q2YmVMZHJadDVkWnNBbE52REMraTBDZXNjaGhnUmJZYWlEQkU1NGxWaUtWM2ErWHFSU2ZDTnZHNHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDczODUxCWZpbGU65r6c5p6iIHYyLmFwcC50YXIuZ3oKa1hVUGx3QnhKeVhMcmlxMnFQWTVHdVBqYUFDeUF0b0ZPQW92bndOdVNxTEYxL09jKzgrSlhuY3JGN1lHTHpkUUk5S29Ib2hLL01UN3hrWGJVRmsrQmc9PQo=",
+            "url": "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.12/LANSHU-v2.3.12-macOS-universal.app.tar.gz"
+        }
+    }
 }
