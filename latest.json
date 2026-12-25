@@ -1,11 +1,19 @@
 {
-    "version":  "2.3.13",
-    "notes":  "新人培训「组员进度」显示最近一次团队测验得分，所有者和组长新增「成绩记录」与已批改答卷明细查看。组员不能查看他人答卷或修改成绩。",
-    "pub_date":  "2026-12-25T06:01:54Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY3NFWGpycWlYWTFqOXRFM2xOdGsyc1FDME1DQ3c2M0JkTmg4R2JVS28vZ1Nyb0oyTEdUL3pQOUphNk1jYStKT0JXb1NDeFA1WG9KdGZORFU2aWZ5NGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTc4MzUzCWZpbGU65r6c5p6iIHYyXzIuMy4xM194NjQtc2V0dXAuZXhlCitDVmx5Wmt0OWJibWhEaHVMS2Q0QUZjcE1MNU5udXBhQVh2bTJHZ2JYcmZUeStoS0pTZE4wSmhHZzFQVjV5MjdUaHBWL0hNd2ZFME9CTDRKUHVkNUFBPT0K",
-                                             "url":  "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.13/lanshu-v2_2.3.13_x64-setup.exe"
-                                         }
-                  }
+    "version": "2.3.13",
+    "notes": "新人培训「组员进度」显示最近一次团队测验得分，所有者和组长新增「成绩记录」与已批改答卷明细查看。组员不能查看他人答卷或修改成绩。",
+    "pub_date": "2026-12-25T06:01:54Z",
+    "platforms": {
+        "windows-x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY3NFWGpycWlYWTFqOXRFM2xOdGsyc1FDME1DQ3c2M0JkTmg4R2JVS28vZ1Nyb0oyTEdUL3pQOUphNk1jYStKT0JXb1NDeFA1WG9KdGZORFU2aWZ5NGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTc4MzUzCWZpbGU65r6c5p6iIHYyXzIuMy4xM194NjQtc2V0dXAuZXhlCitDVmx5Wmt0OWJibWhEaHVMS2Q0QUZjcE1MNU5udXBhQVh2bTJHZ2JYcmZUeStoS0pTZE4wSmhHZzFQVjV5MjdUaHBWL0hNd2ZFME9CTDRKUHVkNUFBPT0K",
+            "url": "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.13/lanshu-v2_2.3.13_x64-setup.exe"
+        },
+        "darwin-aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY2dUTzdTdUxsSTlNd1JyUnVGS0hGNTk0MWZDRmVjdHNyek9NVkZYdHVEcEZ6Qi85azFudWNTL0dsWXBVaXVuT2MxeURYWmVENDNJVFNTaXVzOUNHbndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTc4NDc5CWZpbGU65r6c5p6iIHYyLmFwcC50YXIuZ3oKT25paGhGb0I3cE8xN1R0cnB2NUNwUnZJM2tzWGx2TnZYeFdCU3dHV25vMjVjZEg5RTkxc3FaOVhHQnZsMWNMcFQyUFhkOTduN1EwV3lRRGw2TUpjQkE9PQo=",
+            "url": "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.13/LANSHU-v2.3.13-macOS-universal.app.tar.gz"
+        },
+        "darwin-x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY2dUTzdTdUxsSTlNd1JyUnVGS0hGNTk0MWZDRmVjdHNyek9NVkZYdHVEcEZ6Qi85azFudWNTL0dsWXBVaXVuT2MxeURYWmVENDNJVFNTaXVzOUNHbndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTc4NDc5CWZpbGU65r6c5p6iIHYyLmFwcC50YXIuZ3oKT25paGhGb0I3cE8xN1R0cnB2NUNwUnZJM2tzWGx2TnZYeFdCU3dHV25vMjVjZEg5RTkxc3FaOVhHQnZsMWNMcFQyUFhkOTduN1EwV3lRRGw2TUpjQkE9PQo=",
+            "url": "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.13/LANSHU-v2.3.13-macOS-universal.app.tar.gz"
+        }
+    }
 }
