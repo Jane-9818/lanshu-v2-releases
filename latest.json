@@ -1,11 +1,19 @@
 {
-    "version":  "2.3.14",
-    "notes":  "管理员可以移出、换组和恢复团队成员；去掉情绪回收站板块。",
-    "pub_date":  "2026-12-30T04:48:19Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY3JmNVI2Q1VSZHFrOTBHam5RbkxsV3RtTUYxUXJEeVowSUE5ZVlndEsvVmVBRVlpVlhTMWRZYllJR20wQ2ZybkFSQk9pRjIrN3laUitPbTliZWNTOUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA1OTQ2CWZpbGU65r6c5p6iIHYyXzIuMy4xNF94NjQtc2V0dXAuZXhlCkhsaFRNckxGRFYrdmxkbGU4a2VLd2wraVU1WkYwL3NMamJ5aUVWRFZLQWM2ZzZDTDB3L3haM1RiR1JZZlRVck5ydnR2RjJLZkJ5aWlOc29aYmZUSkRBPT0K",
-                                             "url":  "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.14/lanshu-v2_2.3.14_x64-setup.exe"
-                                         }
-                  }
+    "version": "2.3.14",
+    "notes": "管理员可以移出、换组和恢复团队成员；去掉情绪回收站板块。",
+    "pub_date": "2026-12-30T04:48:19Z",
+    "platforms": {
+        "windows-x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY3JmNVI2Q1VSZHFrOTBHam5RbkxsV3RtTUYxUXJEeVowSUE5ZVlndEsvVmVBRVlpVlhTMWRZYllJR20wQ2ZybkFSQk9pRjIrN3laUitPbTliZWNTOUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA1OTQ2CWZpbGU65r6c5p6iIHYyXzIuMy4xNF94NjQtc2V0dXAuZXhlCkhsaFRNckxGRFYrdmxkbGU4a2VLd2wraVU1WkYwL3NMamJ5aUVWRFZLQWM2ZzZDTDB3L3haM1RiR1JZZlRVck5ydnR2RjJLZkJ5aWlOc29aYmZUSkRBPT0K",
+            "url": "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.14/lanshu-v2_2.3.14_x64-setup.exe"
+        },
+        "darwin-aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY2k1OVpvalROSkhXWm9mWjIzbjFwTDdjdU04UGh0MFl4OGN0VWRGQlh4L3VKMk9tK0QvQWZsVTRubWdkV1NQNDBBR1N5eS9od2U4Z3VTVkJCbzNnanc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA1NDA4CWZpbGU65r6c5p6iIHYyLmFwcC50YXIuZ3oKRGIrNURrRHo3WlFyeURVT1d4azVRLzhESm9Qd1c0N1FsRmROVmJPaFlTMEQyakZ6V08wVlQrYnhDOERyV1dqdU8yaEJ0TVB0NzhtdC9vVkVGcnVqQ3c9PQo=",
+            "url": "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.14/LANSHU-v2.3.14-macOS-universal.app.tar.gz"
+        },
+        "darwin-x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1liYndRbmpkY2k1OVpvalROSkhXWm9mWjIzbjFwTDdjdU04UGh0MFl4OGN0VWRGQlh4L3VKMk9tK0QvQWZsVTRubWdkV1NQNDBBR1N5eS9od2U4Z3VTVkJCbzNnanc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA1NDA4CWZpbGU65r6c5p6iIHYyLmFwcC50YXIuZ3oKRGIrNURrRHo3WlFyeURVT1d4azVRLzhESm9Qd1c0N1FsRmROVmJPaFlTMEQyakZ6V08wVlQrYnhDOERyV1dqdU8yaEJ0TVB0NzhtdC9vVkVGcnVqQ3c9PQo=",
+            "url": "https://github.com/Jane-9818/lanshu-v2-releases/releases/download/v2.3.14/LANSHU-v2.3.14-macOS-universal.app.tar.gz"
+        }
+    }
 }
